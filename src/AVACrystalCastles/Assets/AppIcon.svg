@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVACrystalCastles's icon: a big cut crystal shining over an isometric castle walkway, a raised block with a
+       step down, small gems dotted along its top, on a night-violet tile. The source of AppIcon.ico, AppIcon.png
+       and AppIcon.icns: run make-icons.sh after changing it. AppIcon-small.svg is the same picture with fewer,
+       heavier shapes, for 24 px and under. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1a5a"/>
+      <stop offset="1" stop-color="#0e0a2a"/>
+    </linearGradient>
+    <radialGradient id="shine" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#9af0ff" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#9af0ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#sky)"/>
+  <!-- the walkway: an isometric block (top, left face, right face) with a lower step in front -->
+  <g stroke="#140c30" stroke-width="3" stroke-linejoin="round">
+    <path d="M128 132 L212 174 L128 216 L44 174 Z" fill="#3ac87a"/>
+    <path d="M44 174 L128 216 V236 L44 194 Z" fill="#1e7a4a"/>
+    <path d="M212 174 L128 216 V236 L212 194 Z" fill="#14603a"/>
+    <path d="M128 108 L184 136 L128 164 L72 136 Z" fill="#5ae09a"/>
+    <path d="M72 136 L128 164 V184 L72 156 Z" fill="#2a9a5a"/>
+    <path d="M184 136 L128 164 V184 L184 156 Z" fill="#1e7a4a"/>
+  </g>
+  <!-- gems along the walkway -->
+  <g fill="#ff4a9a" stroke="#5a0a30" stroke-width="2">
+    <path d="M68 174 l6 -6 l6 6 l-6 6 Z"/><path d="M96 190 l6 -6 l6 6 l-6 6 Z"/>
+    <path d="M150 190 l6 -6 l6 6 l-6 6 Z"/><path d="M178 174 l6 -6 l6 6 l-6 6 Z"/>
+    <path d="M122 136 l6 -6 l6 6 l-6 6 Z"/>
+  </g>
+  <!-- the crystal: a brilliant cut, table on top, facets down to a point -->
+  <circle cx="128" cy="72" r="56" fill="url(#shine)"/>
+  <g stroke="#0a3a5a" stroke-width="3" stroke-linejoin="round">
+    <path d="M96 60 L108 40 H148 L160 60 L128 106 Z" fill="#5ad8ff"/>
+    <path d="M96 60 H160 L128 106 Z" fill="#2aa8e8"/>
+    <path d="M108 40 L118 60 L128 40 L138 60 L148 40" fill="none"/>
+    <path d="M118 60 L128 106 L138 60" fill="#7ae8ff"/>
+  </g>
+  <path d="M112 46 L116 52" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#4a3a8a" stroke-opacity="0.6" stroke-width="5"/>
+</svg>
